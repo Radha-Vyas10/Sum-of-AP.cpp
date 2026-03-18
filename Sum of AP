@@ -1,0 +1,17 @@
+
+#include <iostream>
+using namespace std;
+
+int main()
+{ int n,sum;
+    cout<<"Enter no of terms in AP";
+    cin>>n;
+    int a=4;
+    for(int i=1;i<=n;i++){
+    cout<<a<<" "<<endl;
+    a = a+ 3;}
+    
+    cout<<"Print the sum of  terms of AP ";
+    sum=n/2*(2*a+(n-1)*3);
+    cout<<sum;
+}
